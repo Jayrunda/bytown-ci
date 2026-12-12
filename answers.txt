@@ -1,0 +1,3 @@
+Q1: It has needs:test so that if test isn't successful it won't proceed with packaging therefore if one test failts it will not package adn deploy the code. 
+Q2: Continuous delivery requires human approval at the end to deploy while continuous deployment is automated.
+Q3: One difference is that Github Actions is directly intergrated into GitHub while Jenkins is a seperate server that you put together. One reason why a company may prefer Jenkins over GitHub is that they have more control over their data as it can sstay fully in house.
